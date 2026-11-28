@@ -22,7 +22,7 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".Productos"
+            android:name=".ProductosActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
