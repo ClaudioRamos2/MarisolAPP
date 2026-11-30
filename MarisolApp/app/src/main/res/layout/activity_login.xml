@@ -27,12 +27,13 @@
         android:ems="10"
         android:hint="admin@marisol.com"
         android:inputType="textEmailAddress"
+        android:textColorHint="#A29D9D"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.607"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.403" />
+        app:layout_constraintVertical_bias="0.406" />
 
     <EditText
         android:id="@+id/txtPassword"
@@ -41,6 +42,7 @@
         android:ems="10"
         android:hint="Password"
         android:inputType="textPassword"
+        android:textColorHint="#A29D9D"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.601"
@@ -78,6 +80,8 @@
         android:layout_height="67dp"
         android:backgroundTint="#3D405B"
         android:text="INGRESAR"
+        android:textColor="#DED6D6"
+        android:textColorLink="#F2DEDE"
         app:cornerRadius="20dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
